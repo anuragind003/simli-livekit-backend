@@ -1,0 +1,16 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "livekit-agents>=1.5.1",
+    "livekit-plugins-deepgram>=1.5.1",
+    "livekit-plugins-groq>=1.5.1",
+    "livekit-plugins-openai>=1.5.1",
+    "livekit-plugins-silero>=1.5.1",
+    "livekit-plugins-simli>=1.5.1",
+    "livekit-plugins-cartesia>=1.5.1",
+    "python-dotenv>=1.2.2",
+]
